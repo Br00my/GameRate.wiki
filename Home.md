@@ -1,1 +1,1 @@
-[ER](https://lucid.app/publicSegments/view/9a3549a9-46cc-47b5-9b66-4e198d5ebea4/image.png)
+![ER-диаграмма](https://lucid.app/publicSegments/view/1ec35439-29e5-448c-8898-937469da3d8f/image.png))
