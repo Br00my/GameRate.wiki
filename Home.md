@@ -1,1 +1,0 @@
-![ER-диаграмма](https://lucid.app/publicSegments/view/1ec35439-29e5-448c-8898-937469da3d8f/image.png))
